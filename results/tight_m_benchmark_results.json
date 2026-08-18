@@ -1,0 +1,669 @@
+{
+  "environment": {
+    "python": "3.12.13",
+    "python_executable": ".venv/bin/python",
+    "platform": "macOS-26.3.2-arm64-arm-64bit",
+    "gurobi": "13.0.2",
+    "numpy": "2.5.2",
+    "pandas": "2.3.3"
+  },
+  "timing_note": "同一进程顺序执行；运行时间为各实现内部计时，不含 JSON 读取结果写盘。",
+  "results": [
+    {
+      "instance": "instance_05j_02m.json",
+      "jobs": 5,
+      "machines": 2,
+      "column_generation": {
+        "solver": "column_generation",
+        "status": "OPTIMAL_RESTRICTED_MASTER",
+        "objective": 12.0,
+        "runtime_seconds": 0.005165415997907985,
+        "iterations": 2,
+        "initial_columns": 2,
+        "generated_columns": 35,
+        "unique_generated_columns": 35,
+        "duplicate_generated_columns": 0,
+        "total_columns": 37,
+        "unique_total_columns": 37,
+        "pricing_candidates_examined": 79,
+        "negative_reduced_cost_candidates": 34,
+        "nonpositive_reduced_cost_candidates": 47,
+        "maximum_accepted_reduced_cost": 0.0,
+        "duplicate_columns_rejected": 12,
+        "pricing_round_history": [
+          {
+            "round": 1,
+            "candidates_examined": 31,
+            "negative_reduced_cost_candidates": 28,
+            "nonpositive_reduced_cost_candidates": 31,
+            "accepted_unique_columns": 29,
+            "duplicate_columns_rejected": 2,
+            "rmp_objective_before": 300000.0,
+            "rmp_objective_after": 23.0,
+            "objective_improvement": 299977.0,
+            "absolute_objective_change": 299977.0,
+            "stall_rounds": 0
+          },
+          {
+            "round": 2,
+            "candidates_examined": 26,
+            "negative_reduced_cost_candidates": 6,
+            "nonpositive_reduced_cost_candidates": 11,
+            "accepted_unique_columns": 6,
+            "duplicate_columns_rejected": 5,
+            "rmp_objective_before": 23.0,
+            "rmp_objective_after": 12.0,
+            "objective_improvement": 11.0,
+            "absolute_objective_change": 11.0,
+            "stall_rounds": 0
+          },
+          {
+            "round": 3,
+            "candidates_examined": 22,
+            "negative_reduced_cost_candidates": 0,
+            "nonpositive_reduced_cost_candidates": 5,
+            "accepted_unique_columns": 0,
+            "duplicate_columns_rejected": 5
+          }
+        ],
+        "rmp_objective_history": [
+          300000.0,
+          23.0,
+          12.0
+        ],
+        "objective_epsilon": 1e-06,
+        "stall_limit": 3,
+        "stall_rounds_at_stop": 0,
+        "stop_reason": "no_new_nonpositive_reduced_cost_column",
+        "cancelled_jobs": [],
+        "instance": "instances/instance_05j_02m.json"
+      },
+      "arc_gurobi": {
+        "solver": "arc_gurobi",
+        "instance": "instances/instance_05j_02m.json",
+        "status": "OPTIMAL",
+        "objective": 12.0,
+        "best_bound": 12.0,
+        "runtime_seconds": 0.031178951263427734,
+        "mip_gap": 0.0,
+        "node_count": 1.0,
+        "variable_count": 63,
+        "constraint_count": 77,
+        "time_bound_strategy": "machine_load_job_eligibility_and_exact_completion",
+        "maximum_time_upper_bound": 51.0,
+        "log_file": "results/gurobi_logs_tight_m_exact_completion/instance_05j_02m.log",
+        "cancelled_jobs": [],
+        "schedules": {
+          "Machine_01": [
+            1,
+            3,
+            5
+          ],
+          "Machine_02": [
+            2,
+            4
+          ]
+        },
+        "job_times": {
+          "1": {
+            "start": 0.0,
+            "completion": 5.0,
+            "tardiness": 0.0
+          },
+          "2": {
+            "start": 0.0,
+            "completion": 17.0,
+            "tardiness": 2.0
+          },
+          "3": {
+            "start": 5.0,
+            "completion": 23.0,
+            "tardiness": 5.0
+          },
+          "4": {
+            "start": 17.0,
+            "completion": 22.0,
+            "tardiness": 1.0
+          },
+          "5": {
+            "start": 23.0,
+            "completion": 30.0,
+            "tardiness": 4.0
+          }
+        }
+      },
+      "objective_difference": 0.0,
+      "objective_gap_percent": 0.0,
+      "cg_to_best_bound_gap_percent": 0.0
+    },
+    {
+      "instance": "instance_08j_03m.json",
+      "jobs": 8,
+      "machines": 3,
+      "column_generation": {
+        "solver": "column_generation",
+        "status": "OPTIMAL_RESTRICTED_MASTER",
+        "objective": 21.0,
+        "runtime_seconds": 0.007784624998748768,
+        "iterations": 2,
+        "initial_columns": 3,
+        "generated_columns": 57,
+        "unique_generated_columns": 57,
+        "duplicate_generated_columns": 0,
+        "total_columns": 60,
+        "unique_total_columns": 60,
+        "pricing_candidates_examined": 136,
+        "negative_reduced_cost_candidates": 54,
+        "nonpositive_reduced_cost_candidates": 82,
+        "maximum_accepted_reduced_cost": 0.0,
+        "duplicate_columns_rejected": 25,
+        "pricing_round_history": [
+          {
+            "round": 1,
+            "candidates_examined": 52,
+            "negative_reduced_cost_candidates": 48,
+            "nonpositive_reduced_cost_candidates": 52,
+            "accepted_unique_columns": 49,
+            "duplicate_columns_rejected": 3,
+            "rmp_objective_before": 500000.0,
+            "rmp_objective_after": 37.0,
+            "objective_improvement": 499963.0,
+            "absolute_objective_change": 499963.0,
+            "stall_rounds": 0
+          },
+          {
+            "round": 2,
+            "candidates_examined": 50,
+            "negative_reduced_cost_candidates": 6,
+            "nonpositive_reduced_cost_candidates": 20,
+            "accepted_unique_columns": 8,
+            "duplicate_columns_rejected": 12,
+            "rmp_objective_before": 37.0,
+            "rmp_objective_after": 21.0,
+            "objective_improvement": 16.0,
+            "absolute_objective_change": 16.0,
+            "stall_rounds": 0
+          },
+          {
+            "round": 3,
+            "candidates_examined": 34,
+            "negative_reduced_cost_candidates": 0,
+            "nonpositive_reduced_cost_candidates": 10,
+            "accepted_unique_columns": 0,
+            "duplicate_columns_rejected": 10
+          }
+        ],
+        "rmp_objective_history": [
+          500000.0,
+          37.0,
+          21.0
+        ],
+        "objective_epsilon": 1e-06,
+        "stall_limit": 3,
+        "stall_rounds_at_stop": 0,
+        "stop_reason": "no_new_nonpositive_reduced_cost_column",
+        "cancelled_jobs": [],
+        "instance": "instances/instance_08j_03m.json"
+      },
+      "arc_gurobi": {
+        "solver": "arc_gurobi",
+        "instance": "instances/instance_08j_03m.json",
+        "status": "OPTIMAL",
+        "objective": 21.0,
+        "best_bound": 21.0,
+        "runtime_seconds": 0.06448006629943848,
+        "mip_gap": 0.0,
+        "node_count": 92.0,
+        "variable_count": 104,
+        "constraint_count": 126,
+        "time_bound_strategy": "machine_load_job_eligibility_and_exact_completion",
+        "maximum_time_upper_bound": 57.0,
+        "log_file": "results/gurobi_logs_tight_m_exact_completion/instance_08j_03m.log",
+        "cancelled_jobs": [],
+        "schedules": {
+          "Machine_01": [
+            1,
+            4,
+            7
+          ],
+          "Machine_02": [
+            5,
+            8,
+            2
+          ],
+          "Machine_03": [
+            3,
+            6
+          ]
+        },
+        "job_times": {
+          "1": {
+            "start": 0.0,
+            "completion": 7.0,
+            "tardiness": 0.0
+          },
+          "2": {
+            "start": 21.0,
+            "completion": 34.0,
+            "tardiness": 18.0
+          },
+          "3": {
+            "start": 0.0,
+            "completion": 5.0,
+            "tardiness": 0.0
+          },
+          "4": {
+            "start": 7.0,
+            "completion": 15.0,
+            "tardiness": 0.0
+          },
+          "5": {
+            "start": 0.0,
+            "completion": 13.0,
+            "tardiness": 0.0
+          },
+          "6": {
+            "start": 5.0,
+            "completion": 20.0,
+            "tardiness": 2.0
+          },
+          "7": {
+            "start": 15.0,
+            "completion": 21.0,
+            "tardiness": 0.0
+          },
+          "8": {
+            "start": 13.0,
+            "completion": 21.0,
+            "tardiness": 1.0
+          }
+        }
+      },
+      "objective_difference": 0.0,
+      "objective_gap_percent": 0.0,
+      "cg_to_best_bound_gap_percent": 0.0
+    },
+    {
+      "instance": "instance_10j_03m.json",
+      "jobs": 10,
+      "machines": 3,
+      "column_generation": {
+        "solver": "column_generation",
+        "status": "OPTIMAL_RESTRICTED_MASTER",
+        "objective": 97.0,
+        "runtime_seconds": 0.012247207996551879,
+        "iterations": 3,
+        "initial_columns": 3,
+        "generated_columns": 169,
+        "unique_generated_columns": 169,
+        "duplicate_generated_columns": 0,
+        "total_columns": 172,
+        "unique_total_columns": 172,
+        "pricing_candidates_examined": 576,
+        "negative_reduced_cost_candidates": 163,
+        "nonpositive_reduced_cost_candidates": 214,
+        "maximum_accepted_reduced_cost": 0.0,
+        "duplicate_columns_rejected": 45,
+        "pricing_round_history": [
+          {
+            "round": 1,
+            "candidates_examined": 124,
+            "negative_reduced_cost_candidates": 120,
+            "nonpositive_reduced_cost_candidates": 124,
+            "accepted_unique_columns": 121,
+            "duplicate_columns_rejected": 3,
+            "rmp_objective_before": 800000.0,
+            "rmp_objective_after": 118.0,
+            "objective_improvement": 799882.0,
+            "absolute_objective_change": 799882.0,
+            "stall_rounds": 0
+          },
+          {
+            "round": 2,
+            "candidates_examined": 172,
+            "negative_reduced_cost_candidates": 43,
+            "nonpositive_reduced_cost_candidates": 60,
+            "accepted_unique_columns": 46,
+            "duplicate_columns_rejected": 14,
+            "rmp_objective_before": 118.0,
+            "rmp_objective_after": 97.0,
+            "objective_improvement": 21.0,
+            "absolute_objective_change": 21.0,
+            "stall_rounds": 0
+          },
+          {
+            "round": 3,
+            "candidates_examined": 140,
+            "negative_reduced_cost_candidates": 0,
+            "nonpositive_reduced_cost_candidates": 15,
+            "accepted_unique_columns": 2,
+            "duplicate_columns_rejected": 13,
+            "rmp_objective_before": 97.0,
+            "rmp_objective_after": 97.0,
+            "objective_improvement": 0.0,
+            "absolute_objective_change": 0.0,
+            "stall_rounds": 1
+          },
+          {
+            "round": 4,
+            "candidates_examined": 140,
+            "negative_reduced_cost_candidates": 0,
+            "nonpositive_reduced_cost_candidates": 15,
+            "accepted_unique_columns": 0,
+            "duplicate_columns_rejected": 15
+          }
+        ],
+        "rmp_objective_history": [
+          800000.0,
+          118.0,
+          97.0,
+          97.0
+        ],
+        "objective_epsilon": 1e-06,
+        "stall_limit": 3,
+        "stall_rounds_at_stop": 1,
+        "stop_reason": "no_new_nonpositive_reduced_cost_column",
+        "cancelled_jobs": [],
+        "instance": "instances/instance_10j_03m.json"
+      },
+      "arc_gurobi": {
+        "solver": "arc_gurobi",
+        "instance": "instances/instance_10j_03m.json",
+        "status": "OPTIMAL",
+        "objective": 97.0,
+        "best_bound": 96.99999999999676,
+        "runtime_seconds": 1.0253350734710693,
+        "mip_gap": 0.0,
+        "node_count": 13259.0,
+        "variable_count": 145,
+        "constraint_count": 171,
+        "time_bound_strategy": "machine_load_job_eligibility_and_exact_completion",
+        "maximum_time_upper_bound": 71.0,
+        "log_file": "results/gurobi_logs_tight_m_exact_completion/instance_10j_03m.log",
+        "cancelled_jobs": [],
+        "schedules": {
+          "Machine_01": [
+            1,
+            10,
+            4,
+            7
+          ],
+          "Machine_02": [
+            5,
+            8,
+            2
+          ],
+          "Machine_03": [
+            3,
+            9,
+            6
+          ]
+        },
+        "job_times": {
+          "1": {
+            "start": 0.0,
+            "completion": 16.0,
+            "tardiness": 2.0
+          },
+          "2": {
+            "start": 23.0,
+            "completion": 40.0,
+            "tardiness": 23.0
+          },
+          "3": {
+            "start": 0.0,
+            "completion": 16.0,
+            "tardiness": 7.0
+          },
+          "4": {
+            "start": 24.0,
+            "completion": 34.0,
+            "tardiness": 12.0
+          },
+          "5": {
+            "start": 0.0,
+            "completion": 17.0,
+            "tardiness": 3.0
+          },
+          "6": {
+            "start": 25.0,
+            "completion": 39.0,
+            "tardiness": 19.0
+          },
+          "7": {
+            "start": 34.0,
+            "completion": 50.0,
+            "tardiness": 23.0
+          },
+          "8": {
+            "start": 17.0,
+            "completion": 23.0,
+            "tardiness": 2.0
+          },
+          "9": {
+            "start": 16.0,
+            "completion": 25.0,
+            "tardiness": 6.0
+          },
+          "10": {
+            "start": 16.0,
+            "completion": 24.0,
+            "tardiness": 0.0
+          }
+        }
+      },
+      "objective_difference": 0.0,
+      "objective_gap_percent": 0.0,
+      "cg_to_best_bound_gap_percent": 3.34028337635676e-12
+    },
+    {
+      "instance": "instance_15j_04m.json",
+      "jobs": 15,
+      "machines": 4,
+      "column_generation": {
+        "solver": "column_generation",
+        "status": "OPTIMAL_RESTRICTED_MASTER",
+        "objective": 126.0,
+        "runtime_seconds": 0.09481433300243225,
+        "iterations": 3,
+        "initial_columns": 4,
+        "generated_columns": 522,
+        "unique_generated_columns": 522,
+        "duplicate_generated_columns": 0,
+        "total_columns": 526,
+        "unique_total_columns": 526,
+        "pricing_candidates_examined": 1691,
+        "negative_reduced_cost_candidates": 515,
+        "nonpositive_reduced_cost_candidates": 576,
+        "maximum_accepted_reduced_cost": 0.0,
+        "duplicate_columns_rejected": 54,
+        "pricing_round_history": [
+          {
+            "round": 1,
+            "candidates_examined": 492,
+            "negative_reduced_cost_candidates": 486,
+            "nonpositive_reduced_cost_candidates": 491,
+            "accepted_unique_columns": 487,
+            "duplicate_columns_rejected": 4,
+            "rmp_objective_before": 1100000.0,
+            "rmp_objective_after": 156.0,
+            "objective_improvement": 1099844.0,
+            "absolute_objective_change": 1099844.0,
+            "stall_rounds": 0
+          },
+          {
+            "round": 2,
+            "candidates_examined": 453,
+            "negative_reduced_cost_candidates": 20,
+            "nonpositive_reduced_cost_candidates": 42,
+            "accepted_unique_columns": 26,
+            "duplicate_columns_rejected": 16,
+            "rmp_objective_before": 156.0,
+            "rmp_objective_after": 132.0,
+            "objective_improvement": 24.0,
+            "absolute_objective_change": 24.0,
+            "stall_rounds": 0
+          },
+          {
+            "round": 3,
+            "candidates_examined": 389,
+            "negative_reduced_cost_candidates": 9,
+            "nonpositive_reduced_cost_candidates": 26,
+            "accepted_unique_columns": 9,
+            "duplicate_columns_rejected": 17,
+            "rmp_objective_before": 132.0,
+            "rmp_objective_after": 126.0,
+            "objective_improvement": 6.0,
+            "absolute_objective_change": 6.0,
+            "stall_rounds": 0
+          },
+          {
+            "round": 4,
+            "candidates_examined": 357,
+            "negative_reduced_cost_candidates": 0,
+            "nonpositive_reduced_cost_candidates": 17,
+            "accepted_unique_columns": 0,
+            "duplicate_columns_rejected": 17
+          }
+        ],
+        "rmp_objective_history": [
+          1100000.0,
+          156.0,
+          132.0,
+          126.0
+        ],
+        "objective_epsilon": 1e-06,
+        "stall_limit": 3,
+        "stall_rounds_at_stop": 0,
+        "stop_reason": "no_new_nonpositive_reduced_cost_column",
+        "cancelled_jobs": [],
+        "instance": "instances/instance_15j_04m.json"
+      },
+      "arc_gurobi": {
+        "solver": "arc_gurobi",
+        "instance": "instances/instance_15j_04m.json",
+        "status": "OPTIMAL",
+        "objective": 126.0,
+        "best_bound": 125.9999999999944,
+        "runtime_seconds": 1.4048919677734375,
+        "mip_gap": 0.0,
+        "node_count": 16592.0,
+        "variable_count": 242,
+        "constraint_count": 280,
+        "time_bound_strategy": "machine_load_job_eligibility_and_exact_completion",
+        "maximum_time_upper_bound": 115.0,
+        "log_file": "results/gurobi_logs_tight_m_exact_completion/instance_15j_04m.log",
+        "cancelled_jobs": [],
+        "schedules": {
+          "Machine_01": [
+            1,
+            9,
+            5,
+            13
+          ],
+          "Machine_02": [
+            6,
+            10,
+            14,
+            2
+          ],
+          "Machine_03": [
+            3,
+            11,
+            15,
+            7
+          ],
+          "Machine_04": [
+            4,
+            12,
+            8
+          ]
+        },
+        "job_times": {
+          "1": {
+            "start": 0.0,
+            "completion": 6.0,
+            "tardiness": 0.0
+          },
+          "2": {
+            "start": 39.0,
+            "completion": 56.0,
+            "tardiness": 39.0
+          },
+          "3": {
+            "start": 0.0,
+            "completion": 13.0,
+            "tardiness": 0.0
+          },
+          "4": {
+            "start": 0.0,
+            "completion": 6.0,
+            "tardiness": 0.0
+          },
+          "5": {
+            "start": 11.0,
+            "completion": 26.0,
+            "tardiness": 8.0
+          },
+          "6": {
+            "start": 0.0,
+            "completion": 13.0,
+            "tardiness": 0.0
+          },
+          "7": {
+            "start": 38.0,
+            "completion": 54.0,
+            "tardiness": 32.0
+          },
+          "8": {
+            "start": 11.0,
+            "completion": 29.0,
+            "tardiness": 9.0
+          },
+          "9": {
+            "start": 6.0,
+            "completion": 11.0,
+            "tardiness": 0.0
+          },
+          "10": {
+            "start": 13.0,
+            "completion": 26.0,
+            "tardiness": 6.0
+          },
+          "11": {
+            "start": 13.0,
+            "completion": 24.0,
+            "tardiness": 3.0
+          },
+          "12": {
+            "start": 6.0,
+            "completion": 11.0,
+            "tardiness": 0.0
+          },
+          "13": {
+            "start": 26.0,
+            "completion": 36.0,
+            "tardiness": 4.0
+          },
+          "14": {
+            "start": 26.0,
+            "completion": 39.0,
+            "tardiness": 11.0
+          },
+          "15": {
+            "start": 24.0,
+            "completion": 38.0,
+            "tardiness": 14.0
+          }
+        }
+      },
+      "objective_difference": 0.0,
+      "objective_gap_percent": 0.0,
+      "cg_to_best_bound_gap_percent": 4.44371171253142e-12
+    }
+  ],
+  "policy": {
+    "gurobi_time_limit_seconds": 1800.0,
+    "arc_time_bound_strategy": "machine_load_job_eligibility_and_exact_completion"
+  }
+}

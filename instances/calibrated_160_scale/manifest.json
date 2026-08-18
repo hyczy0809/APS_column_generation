@@ -1,0 +1,74 @@
+{
+  "purpose": "105–180 工件完全排序图压力测试；与带时空衔接弧的航班网络不直接等价，尚未运行 Gurobi",
+  "seed": 20260814,
+  "step_jobs": 15,
+  "eligible_machines_per_job": 4,
+  "instances": [
+    {
+      "file": "instance_105j_027m.json",
+      "jobs": 105,
+      "machines": 27,
+      "eligible_machines_per_job_min": 4,
+      "eligible_machines_per_job_max": 4,
+      "compatible_jobs_per_machine_min": 15,
+      "compatible_jobs_per_machine_average": 15.555555555555555,
+      "compatible_jobs_per_machine_max": 16,
+      "arc_x_binary_count": 6960
+    },
+    {
+      "file": "instance_120j_030m.json",
+      "jobs": 120,
+      "machines": 30,
+      "eligible_machines_per_job_min": 4,
+      "eligible_machines_per_job_max": 4,
+      "compatible_jobs_per_machine_min": 16,
+      "compatible_jobs_per_machine_average": 16.0,
+      "compatible_jobs_per_machine_max": 16,
+      "arc_x_binary_count": 8160
+    },
+    {
+      "file": "instance_135j_034m.json",
+      "jobs": 135,
+      "machines": 34,
+      "eligible_machines_per_job_min": 4,
+      "eligible_machines_per_job_max": 4,
+      "compatible_jobs_per_machine_min": 15,
+      "compatible_jobs_per_machine_average": 15.882352941176471,
+      "compatible_jobs_per_machine_max": 16,
+      "arc_x_binary_count": 9120
+    },
+    {
+      "file": "instance_150j_038m.json",
+      "jobs": 150,
+      "machines": 38,
+      "eligible_machines_per_job_min": 4,
+      "eligible_machines_per_job_max": 4,
+      "compatible_jobs_per_machine_min": 15,
+      "compatible_jobs_per_machine_average": 15.789473684210526,
+      "compatible_jobs_per_machine_max": 16,
+      "arc_x_binary_count": 10080
+    },
+    {
+      "file": "instance_165j_042m.json",
+      "jobs": 165,
+      "machines": 42,
+      "eligible_machines_per_job_min": 4,
+      "eligible_machines_per_job_max": 4,
+      "compatible_jobs_per_machine_min": 15,
+      "compatible_jobs_per_machine_average": 15.714285714285714,
+      "compatible_jobs_per_machine_max": 16,
+      "arc_x_binary_count": 11040
+    },
+    {
+      "file": "instance_180j_045m.json",
+      "jobs": 180,
+      "machines": 45,
+      "eligible_machines_per_job_min": 4,
+      "eligible_machines_per_job_max": 4,
+      "compatible_jobs_per_machine_min": 16,
+      "compatible_jobs_per_machine_average": 16.0,
+      "compatible_jobs_per_machine_max": 16,
+      "arc_x_binary_count": 12240
+    }
+  ]
+}

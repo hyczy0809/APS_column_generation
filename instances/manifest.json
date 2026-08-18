@@ -1,0 +1,25 @@
+{
+  "seed": 20260812,
+  "instances": [
+    {
+      "file": "instance_05j_02m.json",
+      "jobs": 5,
+      "machines": 2
+    },
+    {
+      "file": "instance_08j_03m.json",
+      "jobs": 8,
+      "machines": 3
+    },
+    {
+      "file": "instance_10j_03m.json",
+      "jobs": 10,
+      "machines": 3
+    },
+    {
+      "file": "instance_15j_04m.json",
+      "jobs": 15,
+      "machines": 4
+    }
+  ]
+}

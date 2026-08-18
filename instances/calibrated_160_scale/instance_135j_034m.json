@@ -1,0 +1,2917 @@
+{
+  "Schema Version": 1,
+  "Instance Name": "virtual_135j_34m",
+  "Description": "无优先级异构并行机，总拖期 + 取消惩罚测试实例",
+  "Machines": [
+    {
+      "Machine ID": "Machine_01",
+      "Hash ID of Machine": "virtual-machine-01",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_02",
+      "Hash ID of Machine": "virtual-machine-02",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_03",
+      "Hash ID of Machine": "virtual-machine-03",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_04",
+      "Hash ID of Machine": "virtual-machine-04",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_05",
+      "Hash ID of Machine": "virtual-machine-05",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_06",
+      "Hash ID of Machine": "virtual-machine-06",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_07",
+      "Hash ID of Machine": "virtual-machine-07",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_08",
+      "Hash ID of Machine": "virtual-machine-08",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_09",
+      "Hash ID of Machine": "virtual-machine-09",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_10",
+      "Hash ID of Machine": "virtual-machine-10",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_11",
+      "Hash ID of Machine": "virtual-machine-11",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_12",
+      "Hash ID of Machine": "virtual-machine-12",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_13",
+      "Hash ID of Machine": "virtual-machine-13",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_14",
+      "Hash ID of Machine": "virtual-machine-14",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_15",
+      "Hash ID of Machine": "virtual-machine-15",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_16",
+      "Hash ID of Machine": "virtual-machine-16",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_17",
+      "Hash ID of Machine": "virtual-machine-17",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_18",
+      "Hash ID of Machine": "virtual-machine-18",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_19",
+      "Hash ID of Machine": "virtual-machine-19",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_20",
+      "Hash ID of Machine": "virtual-machine-20",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_21",
+      "Hash ID of Machine": "virtual-machine-21",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_22",
+      "Hash ID of Machine": "virtual-machine-22",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_23",
+      "Hash ID of Machine": "virtual-machine-23",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_24",
+      "Hash ID of Machine": "virtual-machine-24",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_25",
+      "Hash ID of Machine": "virtual-machine-25",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_26",
+      "Hash ID of Machine": "virtual-machine-26",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_27",
+      "Hash ID of Machine": "virtual-machine-27",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_28",
+      "Hash ID of Machine": "virtual-machine-28",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_29",
+      "Hash ID of Machine": "virtual-machine-29",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_30",
+      "Hash ID of Machine": "virtual-machine-30",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_31",
+      "Hash ID of Machine": "virtual-machine-31",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_32",
+      "Hash ID of Machine": "virtual-machine-32",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_33",
+      "Hash ID of Machine": "virtual-machine-33",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    },
+    {
+      "Machine ID": "Machine_34",
+      "Hash ID of Machine": "virtual-machine-34",
+      "Operations": [
+        "010"
+      ],
+      "Is Line": false,
+      "Setup Costs": {},
+      "Transfer Times": {}
+    }
+  ],
+  "Jobs": [
+    {
+      "Job ID": 1,
+      "Hash ID of Job": "virtual-job-001",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_01": 10,
+            "Machine_09": 30,
+            "Machine_17": 41,
+            "Machine_25": 62
+          }
+        }
+      ],
+      "Due Time": 11,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 2,
+      "Hash ID of Job": "virtual-job-002",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_02": 12,
+            "Machine_10": 30,
+            "Machine_18": 49,
+            "Machine_26": 65
+          }
+        }
+      ],
+      "Due Time": 16,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 3,
+      "Hash ID of Job": "virtual-job-003",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_03": 15,
+            "Machine_11": 28,
+            "Machine_19": 45,
+            "Machine_27": 60
+          }
+        }
+      ],
+      "Due Time": 11,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 4,
+      "Hash ID of Job": "virtual-job-004",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_04": 16,
+            "Machine_12": 33,
+            "Machine_20": 38,
+            "Machine_28": 63
+          }
+        }
+      ],
+      "Due Time": 11,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 5,
+      "Hash ID of Job": "virtual-job-005",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_05": 11,
+            "Machine_13": 26,
+            "Machine_21": 47,
+            "Machine_29": 64
+          }
+        }
+      ],
+      "Due Time": 12,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 6,
+      "Hash ID of Job": "virtual-job-006",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_06": 8,
+            "Machine_14": 21,
+            "Machine_22": 43,
+            "Machine_30": 60
+          }
+        }
+      ],
+      "Due Time": 14,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 7,
+      "Hash ID of Job": "virtual-job-007",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_07": 17,
+            "Machine_15": 25,
+            "Machine_23": 43,
+            "Machine_31": 53
+          }
+        }
+      ],
+      "Due Time": 11,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 8,
+      "Hash ID of Job": "virtual-job-008",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_08": 13,
+            "Machine_16": 28,
+            "Machine_24": 50,
+            "Machine_32": 55
+          }
+        }
+      ],
+      "Due Time": 17,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 9,
+      "Hash ID of Job": "virtual-job-009",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_09": 6,
+            "Machine_17": 23,
+            "Machine_25": 48,
+            "Machine_33": 54
+          }
+        }
+      ],
+      "Due Time": 11,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 10,
+      "Hash ID of Job": "virtual-job-010",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_10": 10,
+            "Machine_18": 30,
+            "Machine_26": 47,
+            "Machine_34": 61
+          }
+        }
+      ],
+      "Due Time": 15,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 11,
+      "Hash ID of Job": "virtual-job-011",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_01": 34,
+            "Machine_11": 9,
+            "Machine_19": 33,
+            "Machine_27": 50
+          }
+        }
+      ],
+      "Due Time": 13,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 12,
+      "Hash ID of Job": "virtual-job-012",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_02": 31,
+            "Machine_12": 17,
+            "Machine_20": 30,
+            "Machine_28": 44
+          }
+        }
+      ],
+      "Due Time": 11,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 13,
+      "Hash ID of Job": "virtual-job-013",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_03": 32,
+            "Machine_13": 11,
+            "Machine_21": 28,
+            "Machine_29": 49
+          }
+        }
+      ],
+      "Due Time": 11,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 14,
+      "Hash ID of Job": "virtual-job-014",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_04": 26,
+            "Machine_14": 15,
+            "Machine_22": 21,
+            "Machine_30": 46
+          }
+        }
+      ],
+      "Due Time": 13,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 15,
+      "Hash ID of Job": "virtual-job-015",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_05": 29,
+            "Machine_15": 15,
+            "Machine_23": 32,
+            "Machine_31": 44
+          }
+        }
+      ],
+      "Due Time": 12,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 16,
+      "Hash ID of Job": "virtual-job-016",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_06": 29,
+            "Machine_16": 18,
+            "Machine_24": 28,
+            "Machine_32": 50
+          }
+        }
+      ],
+      "Due Time": 10,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 17,
+      "Hash ID of Job": "virtual-job-017",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_07": 30,
+            "Machine_17": 12,
+            "Machine_25": 26,
+            "Machine_33": 42
+          }
+        }
+      ],
+      "Due Time": 11,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 18,
+      "Hash ID of Job": "virtual-job-018",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_08": 27,
+            "Machine_18": 9,
+            "Machine_26": 30,
+            "Machine_34": 37
+          }
+        }
+      ],
+      "Due Time": 15,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 19,
+      "Hash ID of Job": "virtual-job-019",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_01": 53,
+            "Machine_09": 38,
+            "Machine_19": 7,
+            "Machine_27": 31
+          }
+        }
+      ],
+      "Due Time": 9,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 20,
+      "Hash ID of Job": "virtual-job-020",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_02": 47,
+            "Machine_10": 26,
+            "Machine_20": 6,
+            "Machine_28": 29
+          }
+        }
+      ],
+      "Due Time": 9,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 21,
+      "Hash ID of Job": "virtual-job-021",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_03": 48,
+            "Machine_11": 25,
+            "Machine_21": 18,
+            "Machine_29": 25
+          }
+        }
+      ],
+      "Due Time": 15,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 22,
+      "Hash ID of Job": "virtual-job-022",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_04": 46,
+            "Machine_12": 25,
+            "Machine_22": 8,
+            "Machine_30": 34
+          }
+        }
+      ],
+      "Due Time": 16,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 23,
+      "Hash ID of Job": "virtual-job-023",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_05": 44,
+            "Machine_13": 31,
+            "Machine_23": 12,
+            "Machine_31": 26
+          }
+        }
+      ],
+      "Due Time": 17,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 24,
+      "Hash ID of Job": "virtual-job-024",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_06": 51,
+            "Machine_14": 37,
+            "Machine_24": 5,
+            "Machine_32": 32
+          }
+        }
+      ],
+      "Due Time": 14,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 25,
+      "Hash ID of Job": "virtual-job-025",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_07": 54,
+            "Machine_15": 32,
+            "Machine_25": 12,
+            "Machine_33": 33
+          }
+        }
+      ],
+      "Due Time": 14,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 26,
+      "Hash ID of Job": "virtual-job-026",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_08": 51,
+            "Machine_16": 27,
+            "Machine_26": 16,
+            "Machine_34": 31
+          }
+        }
+      ],
+      "Due Time": 14,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 27,
+      "Hash ID of Job": "virtual-job-027",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_01": 64,
+            "Machine_09": 42,
+            "Machine_17": 31,
+            "Machine_27": 10
+          }
+        }
+      ],
+      "Due Time": 9,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 28,
+      "Hash ID of Job": "virtual-job-028",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_02": 68,
+            "Machine_10": 48,
+            "Machine_18": 37,
+            "Machine_28": 13
+          }
+        }
+      ],
+      "Due Time": 10,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 29,
+      "Hash ID of Job": "virtual-job-029",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_03": 59,
+            "Machine_11": 41,
+            "Machine_19": 25,
+            "Machine_29": 13
+          }
+        }
+      ],
+      "Due Time": 16,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 30,
+      "Hash ID of Job": "virtual-job-030",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_04": 63,
+            "Machine_12": 47,
+            "Machine_20": 35,
+            "Machine_30": 13
+          }
+        }
+      ],
+      "Due Time": 13,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 31,
+      "Hash ID of Job": "virtual-job-031",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_05": 67,
+            "Machine_13": 50,
+            "Machine_21": 37,
+            "Machine_31": 11
+          }
+        }
+      ],
+      "Due Time": 9,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 32,
+      "Hash ID of Job": "virtual-job-032",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_06": 66,
+            "Machine_14": 48,
+            "Machine_22": 35,
+            "Machine_32": 14
+          }
+        }
+      ],
+      "Due Time": 12,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 33,
+      "Hash ID of Job": "virtual-job-033",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_07": 63,
+            "Machine_15": 48,
+            "Machine_23": 29,
+            "Machine_33": 6
+          }
+        }
+      ],
+      "Due Time": 16,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 34,
+      "Hash ID of Job": "virtual-job-034",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_08": 60,
+            "Machine_16": 44,
+            "Machine_24": 33,
+            "Machine_34": 16
+          }
+        }
+      ],
+      "Due Time": 15,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 35,
+      "Hash ID of Job": "virtual-job-035",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_01": 6,
+            "Machine_09": 33,
+            "Machine_17": 46,
+            "Machine_25": 54
+          }
+        }
+      ],
+      "Due Time": 19,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 36,
+      "Hash ID of Job": "virtual-job-036",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_02": 9,
+            "Machine_10": 26,
+            "Machine_18": 40,
+            "Machine_26": 60
+          }
+        }
+      ],
+      "Due Time": 21,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 37,
+      "Hash ID of Job": "virtual-job-037",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_03": 13,
+            "Machine_11": 28,
+            "Machine_19": 38,
+            "Machine_27": 53
+          }
+        }
+      ],
+      "Due Time": 22,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 38,
+      "Hash ID of Job": "virtual-job-038",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_04": 16,
+            "Machine_12": 27,
+            "Machine_20": 42,
+            "Machine_28": 57
+          }
+        }
+      ],
+      "Due Time": 22,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 39,
+      "Hash ID of Job": "virtual-job-039",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_05": 9,
+            "Machine_13": 31,
+            "Machine_21": 50,
+            "Machine_29": 63
+          }
+        }
+      ],
+      "Due Time": 16,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 40,
+      "Hash ID of Job": "virtual-job-040",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_06": 13,
+            "Machine_14": 24,
+            "Machine_22": 45,
+            "Machine_30": 59
+          }
+        }
+      ],
+      "Due Time": 18,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 41,
+      "Hash ID of Job": "virtual-job-041",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_07": 17,
+            "Machine_15": 22,
+            "Machine_23": 43,
+            "Machine_31": 61
+          }
+        }
+      ],
+      "Due Time": 19,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 42,
+      "Hash ID of Job": "virtual-job-042",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_08": 5,
+            "Machine_16": 32,
+            "Machine_24": 37,
+            "Machine_32": 66
+          }
+        }
+      ],
+      "Due Time": 16,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 43,
+      "Hash ID of Job": "virtual-job-043",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_09": 17,
+            "Machine_17": 23,
+            "Machine_25": 43,
+            "Machine_33": 54
+          }
+        }
+      ],
+      "Due Time": 22,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 44,
+      "Hash ID of Job": "virtual-job-044",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_10": 8,
+            "Machine_18": 30,
+            "Machine_26": 43,
+            "Machine_34": 66
+          }
+        }
+      ],
+      "Due Time": 20,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 45,
+      "Hash ID of Job": "virtual-job-045",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_01": 34,
+            "Machine_11": 8,
+            "Machine_19": 34,
+            "Machine_27": 39
+          }
+        }
+      ],
+      "Due Time": 14,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 46,
+      "Hash ID of Job": "virtual-job-046",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_02": 38,
+            "Machine_12": 16,
+            "Machine_20": 34,
+            "Machine_28": 50
+          }
+        }
+      ],
+      "Due Time": 16,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 47,
+      "Hash ID of Job": "virtual-job-047",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_03": 30,
+            "Machine_13": 12,
+            "Machine_21": 23,
+            "Machine_29": 48
+          }
+        }
+      ],
+      "Due Time": 19,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 48,
+      "Hash ID of Job": "virtual-job-048",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_04": 30,
+            "Machine_14": 11,
+            "Machine_22": 23,
+            "Machine_30": 46
+          }
+        }
+      ],
+      "Due Time": 20,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 49,
+      "Hash ID of Job": "virtual-job-049",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_05": 35,
+            "Machine_15": 16,
+            "Machine_23": 23,
+            "Machine_31": 45
+          }
+        }
+      ],
+      "Due Time": 19,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 50,
+      "Hash ID of Job": "virtual-job-050",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_06": 30,
+            "Machine_16": 11,
+            "Machine_24": 24,
+            "Machine_32": 44
+          }
+        }
+      ],
+      "Due Time": 21,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 51,
+      "Hash ID of Job": "virtual-job-051",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_07": 35,
+            "Machine_17": 15,
+            "Machine_25": 22,
+            "Machine_33": 44
+          }
+        }
+      ],
+      "Due Time": 17,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 52,
+      "Hash ID of Job": "virtual-job-052",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_08": 32,
+            "Machine_18": 14,
+            "Machine_26": 25,
+            "Machine_34": 40
+          }
+        }
+      ],
+      "Due Time": 18,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 53,
+      "Hash ID of Job": "virtual-job-053",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_01": 47,
+            "Machine_09": 35,
+            "Machine_19": 7,
+            "Machine_27": 23
+          }
+        }
+      ],
+      "Due Time": 21,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 54,
+      "Hash ID of Job": "virtual-job-054",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_02": 42,
+            "Machine_10": 31,
+            "Machine_20": 14,
+            "Machine_28": 25
+          }
+        }
+      ],
+      "Due Time": 18,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 55,
+      "Hash ID of Job": "virtual-job-055",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_03": 53,
+            "Machine_11": 29,
+            "Machine_21": 7,
+            "Machine_29": 31
+          }
+        }
+      ],
+      "Due Time": 17,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 56,
+      "Hash ID of Job": "virtual-job-056",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_04": 53,
+            "Machine_12": 34,
+            "Machine_22": 5,
+            "Machine_30": 30
+          }
+        }
+      ],
+      "Due Time": 19,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 57,
+      "Hash ID of Job": "virtual-job-057",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_05": 41,
+            "Machine_13": 27,
+            "Machine_23": 9,
+            "Machine_31": 31
+          }
+        }
+      ],
+      "Due Time": 20,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 58,
+      "Hash ID of Job": "virtual-job-058",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_06": 51,
+            "Machine_14": 27,
+            "Machine_24": 5,
+            "Machine_32": 33
+          }
+        }
+      ],
+      "Due Time": 19,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 59,
+      "Hash ID of Job": "virtual-job-059",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_07": 52,
+            "Machine_15": 38,
+            "Machine_25": 12,
+            "Machine_33": 25
+          }
+        }
+      ],
+      "Due Time": 21,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 60,
+      "Hash ID of Job": "virtual-job-060",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_08": 53,
+            "Machine_16": 30,
+            "Machine_26": 12,
+            "Machine_34": 34
+          }
+        }
+      ],
+      "Due Time": 16,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 61,
+      "Hash ID of Job": "virtual-job-061",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_01": 64,
+            "Machine_09": 49,
+            "Machine_17": 33,
+            "Machine_27": 8
+          }
+        }
+      ],
+      "Due Time": 15,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 62,
+      "Hash ID of Job": "virtual-job-062",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_02": 64,
+            "Machine_10": 42,
+            "Machine_18": 32,
+            "Machine_28": 17
+          }
+        }
+      ],
+      "Due Time": 16,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 63,
+      "Hash ID of Job": "virtual-job-063",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_03": 59,
+            "Machine_11": 49,
+            "Machine_19": 31,
+            "Machine_29": 10
+          }
+        }
+      ],
+      "Due Time": 20,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 64,
+      "Hash ID of Job": "virtual-job-064",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_04": 70,
+            "Machine_12": 46,
+            "Machine_20": 26,
+            "Machine_30": 5
+          }
+        }
+      ],
+      "Due Time": 22,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 65,
+      "Hash ID of Job": "virtual-job-065",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_05": 64,
+            "Machine_13": 47,
+            "Machine_21": 30,
+            "Machine_31": 13
+          }
+        }
+      ],
+      "Due Time": 18,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 66,
+      "Hash ID of Job": "virtual-job-066",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_06": 65,
+            "Machine_14": 53,
+            "Machine_22": 38,
+            "Machine_32": 16
+          }
+        }
+      ],
+      "Due Time": 21,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 67,
+      "Hash ID of Job": "virtual-job-067",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_07": 64,
+            "Machine_15": 44,
+            "Machine_23": 27,
+            "Machine_33": 17
+          }
+        }
+      ],
+      "Due Time": 19,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 68,
+      "Hash ID of Job": "virtual-job-068",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_08": 57,
+            "Machine_16": 53,
+            "Machine_24": 27,
+            "Machine_34": 9
+          }
+        }
+      ],
+      "Due Time": 15,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 69,
+      "Hash ID of Job": "virtual-job-069",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_01": 11,
+            "Machine_09": 22,
+            "Machine_17": 45,
+            "Machine_25": 58
+          }
+        }
+      ],
+      "Due Time": 26,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 70,
+      "Hash ID of Job": "virtual-job-070",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_02": 14,
+            "Machine_10": 22,
+            "Machine_18": 37,
+            "Machine_26": 53
+          }
+        }
+      ],
+      "Due Time": 27,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 71,
+      "Hash ID of Job": "virtual-job-071",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_03": 17,
+            "Machine_11": 21,
+            "Machine_19": 49,
+            "Machine_27": 59
+          }
+        }
+      ],
+      "Due Time": 19,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 72,
+      "Hash ID of Job": "virtual-job-072",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_04": 8,
+            "Machine_12": 23,
+            "Machine_20": 40,
+            "Machine_28": 62
+          }
+        }
+      ],
+      "Due Time": 27,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 73,
+      "Hash ID of Job": "virtual-job-073",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_05": 7,
+            "Machine_13": 25,
+            "Machine_21": 40,
+            "Machine_29": 65
+          }
+        }
+      ],
+      "Due Time": 26,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 74,
+      "Hash ID of Job": "virtual-job-074",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_06": 18,
+            "Machine_14": 21,
+            "Machine_22": 39,
+            "Machine_30": 66
+          }
+        }
+      ],
+      "Due Time": 20,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 75,
+      "Hash ID of Job": "virtual-job-075",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_07": 6,
+            "Machine_15": 31,
+            "Machine_23": 48,
+            "Machine_31": 54
+          }
+        }
+      ],
+      "Due Time": 26,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 76,
+      "Hash ID of Job": "virtual-job-076",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_08": 5,
+            "Machine_16": 30,
+            "Machine_24": 38,
+            "Machine_32": 63
+          }
+        }
+      ],
+      "Due Time": 23,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 77,
+      "Hash ID of Job": "virtual-job-077",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_09": 8,
+            "Machine_17": 25,
+            "Machine_25": 44,
+            "Machine_33": 61
+          }
+        }
+      ],
+      "Due Time": 24,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 78,
+      "Hash ID of Job": "virtual-job-078",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_10": 17,
+            "Machine_18": 21,
+            "Machine_26": 42,
+            "Machine_34": 64
+          }
+        }
+      ],
+      "Due Time": 24,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 79,
+      "Hash ID of Job": "virtual-job-079",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_01": 27,
+            "Machine_11": 15,
+            "Machine_19": 27,
+            "Machine_27": 37
+          }
+        }
+      ],
+      "Due Time": 22,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 80,
+      "Hash ID of Job": "virtual-job-080",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_02": 25,
+            "Machine_12": 8,
+            "Machine_20": 30,
+            "Machine_28": 48
+          }
+        }
+      ],
+      "Due Time": 21,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 81,
+      "Hash ID of Job": "virtual-job-081",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_03": 31,
+            "Machine_13": 16,
+            "Machine_21": 21,
+            "Machine_29": 47
+          }
+        }
+      ],
+      "Due Time": 27,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 82,
+      "Hash ID of Job": "virtual-job-082",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_04": 29,
+            "Machine_14": 17,
+            "Machine_22": 31,
+            "Machine_30": 50
+          }
+        }
+      ],
+      "Due Time": 26,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 83,
+      "Hash ID of Job": "virtual-job-083",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_05": 28,
+            "Machine_15": 18,
+            "Machine_23": 32,
+            "Machine_31": 49
+          }
+        }
+      ],
+      "Due Time": 26,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 84,
+      "Hash ID of Job": "virtual-job-084",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_06": 32,
+            "Machine_16": 6,
+            "Machine_24": 22,
+            "Machine_32": 41
+          }
+        }
+      ],
+      "Due Time": 24,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 85,
+      "Hash ID of Job": "virtual-job-085",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_07": 26,
+            "Machine_17": 9,
+            "Machine_25": 27,
+            "Machine_33": 50
+          }
+        }
+      ],
+      "Due Time": 21,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 86,
+      "Hash ID of Job": "virtual-job-086",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_08": 31,
+            "Machine_18": 10,
+            "Machine_26": 32,
+            "Machine_34": 38
+          }
+        }
+      ],
+      "Due Time": 24,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 87,
+      "Hash ID of Job": "virtual-job-087",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_01": 47,
+            "Machine_09": 34,
+            "Machine_19": 15,
+            "Machine_27": 34
+          }
+        }
+      ],
+      "Due Time": 24,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 88,
+      "Hash ID of Job": "virtual-job-088",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_02": 52,
+            "Machine_10": 32,
+            "Machine_20": 5,
+            "Machine_28": 21
+          }
+        }
+      ],
+      "Due Time": 25,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 89,
+      "Hash ID of Job": "virtual-job-089",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_03": 43,
+            "Machine_11": 36,
+            "Machine_21": 17,
+            "Machine_29": 25
+          }
+        }
+      ],
+      "Due Time": 19,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 90,
+      "Hash ID of Job": "virtual-job-090",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_04": 52,
+            "Machine_12": 37,
+            "Machine_22": 8,
+            "Machine_30": 32
+          }
+        }
+      ],
+      "Due Time": 23,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 91,
+      "Hash ID of Job": "virtual-job-091",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_05": 44,
+            "Machine_13": 32,
+            "Machine_23": 9,
+            "Machine_31": 23
+          }
+        }
+      ],
+      "Due Time": 24,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 92,
+      "Hash ID of Job": "virtual-job-092",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_06": 44,
+            "Machine_14": 31,
+            "Machine_24": 17,
+            "Machine_32": 21
+          }
+        }
+      ],
+      "Due Time": 24,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 93,
+      "Hash ID of Job": "virtual-job-093",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_07": 47,
+            "Machine_15": 31,
+            "Machine_25": 16,
+            "Machine_33": 28
+          }
+        }
+      ],
+      "Due Time": 26,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 94,
+      "Hash ID of Job": "virtual-job-094",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_08": 42,
+            "Machine_16": 31,
+            "Machine_26": 5,
+            "Machine_34": 29
+          }
+        }
+      ],
+      "Due Time": 19,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 95,
+      "Hash ID of Job": "virtual-job-095",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_01": 66,
+            "Machine_09": 43,
+            "Machine_17": 34,
+            "Machine_27": 17
+          }
+        }
+      ],
+      "Due Time": 27,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 96,
+      "Hash ID of Job": "virtual-job-096",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_02": 60,
+            "Machine_10": 47,
+            "Machine_18": 27,
+            "Machine_28": 5
+          }
+        }
+      ],
+      "Due Time": 22,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 97,
+      "Hash ID of Job": "virtual-job-097",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_03": 59,
+            "Machine_11": 52,
+            "Machine_19": 38,
+            "Machine_29": 14
+          }
+        }
+      ],
+      "Due Time": 27,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 98,
+      "Hash ID of Job": "virtual-job-098",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_04": 57,
+            "Machine_12": 53,
+            "Machine_20": 25,
+            "Machine_30": 13
+          }
+        }
+      ],
+      "Due Time": 26,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 99,
+      "Hash ID of Job": "virtual-job-099",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_05": 63,
+            "Machine_13": 50,
+            "Machine_21": 30,
+            "Machine_31": 16
+          }
+        }
+      ],
+      "Due Time": 27,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 100,
+      "Hash ID of Job": "virtual-job-100",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_06": 60,
+            "Machine_14": 46,
+            "Machine_22": 30,
+            "Machine_32": 12
+          }
+        }
+      ],
+      "Due Time": 25,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 101,
+      "Hash ID of Job": "virtual-job-101",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_07": 62,
+            "Machine_15": 48,
+            "Machine_23": 31,
+            "Machine_33": 18
+          }
+        }
+      ],
+      "Due Time": 22,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 102,
+      "Hash ID of Job": "virtual-job-102",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_08": 66,
+            "Machine_16": 44,
+            "Machine_24": 28,
+            "Machine_34": 10
+          }
+        }
+      ],
+      "Due Time": 22,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 103,
+      "Hash ID of Job": "virtual-job-103",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_01": 12,
+            "Machine_09": 28,
+            "Machine_17": 43,
+            "Machine_25": 63
+          }
+        }
+      ],
+      "Due Time": 29,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 104,
+      "Hash ID of Job": "virtual-job-104",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_02": 6,
+            "Machine_10": 31,
+            "Machine_18": 39,
+            "Machine_26": 55
+          }
+        }
+      ],
+      "Due Time": 26,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 105,
+      "Hash ID of Job": "virtual-job-105",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_03": 8,
+            "Machine_11": 32,
+            "Machine_19": 45,
+            "Machine_27": 53
+          }
+        }
+      ],
+      "Due Time": 27,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 106,
+      "Hash ID of Job": "virtual-job-106",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_04": 12,
+            "Machine_12": 23,
+            "Machine_20": 38,
+            "Machine_28": 54
+          }
+        }
+      ],
+      "Due Time": 26,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 107,
+      "Hash ID of Job": "virtual-job-107",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_05": 10,
+            "Machine_13": 26,
+            "Machine_21": 50,
+            "Machine_29": 59
+          }
+        }
+      ],
+      "Due Time": 29,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 108,
+      "Hash ID of Job": "virtual-job-108",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_06": 7,
+            "Machine_14": 24,
+            "Machine_22": 41,
+            "Machine_30": 66
+          }
+        }
+      ],
+      "Due Time": 27,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 109,
+      "Hash ID of Job": "virtual-job-109",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_07": 6,
+            "Machine_15": 31,
+            "Machine_23": 40,
+            "Machine_31": 64
+          }
+        }
+      ],
+      "Due Time": 30,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 110,
+      "Hash ID of Job": "virtual-job-110",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_08": 8,
+            "Machine_16": 28,
+            "Machine_24": 50,
+            "Machine_32": 55
+          }
+        }
+      ],
+      "Due Time": 28,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 111,
+      "Hash ID of Job": "virtual-job-111",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_09": 18,
+            "Machine_17": 26,
+            "Machine_25": 46,
+            "Machine_33": 57
+          }
+        }
+      ],
+      "Due Time": 30,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 112,
+      "Hash ID of Job": "virtual-job-112",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_10": 6,
+            "Machine_18": 34,
+            "Machine_26": 46,
+            "Machine_34": 66
+          }
+        }
+      ],
+      "Due Time": 31,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 113,
+      "Hash ID of Job": "virtual-job-113",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_01": 29,
+            "Machine_11": 13,
+            "Machine_19": 31,
+            "Machine_27": 46
+          }
+        }
+      ],
+      "Due Time": 30,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 114,
+      "Hash ID of Job": "virtual-job-114",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_02": 29,
+            "Machine_12": 15,
+            "Machine_20": 29,
+            "Machine_28": 39
+          }
+        }
+      ],
+      "Due Time": 28,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 115,
+      "Hash ID of Job": "virtual-job-115",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_03": 28,
+            "Machine_13": 12,
+            "Machine_21": 22,
+            "Machine_29": 40
+          }
+        }
+      ],
+      "Due Time": 26,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 116,
+      "Hash ID of Job": "virtual-job-116",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_04": 37,
+            "Machine_14": 6,
+            "Machine_22": 28,
+            "Machine_30": 42
+          }
+        }
+      ],
+      "Due Time": 31,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 117,
+      "Hash ID of Job": "virtual-job-117",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_05": 33,
+            "Machine_15": 7,
+            "Machine_23": 32,
+            "Machine_31": 39
+          }
+        }
+      ],
+      "Due Time": 24,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 118,
+      "Hash ID of Job": "virtual-job-118",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_06": 29,
+            "Machine_16": 7,
+            "Machine_24": 27,
+            "Machine_32": 41
+          }
+        }
+      ],
+      "Due Time": 25,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 119,
+      "Hash ID of Job": "virtual-job-119",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_07": 26,
+            "Machine_17": 7,
+            "Machine_25": 34,
+            "Machine_33": 47
+          }
+        }
+      ],
+      "Due Time": 27,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 120,
+      "Hash ID of Job": "virtual-job-120",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_08": 32,
+            "Machine_18": 8,
+            "Machine_26": 31,
+            "Machine_34": 38
+          }
+        }
+      ],
+      "Due Time": 32,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 121,
+      "Hash ID of Job": "virtual-job-121",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_01": 47,
+            "Machine_09": 25,
+            "Machine_19": 12,
+            "Machine_27": 34
+          }
+        }
+      ],
+      "Due Time": 29,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 122,
+      "Hash ID of Job": "virtual-job-122",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_02": 43,
+            "Machine_10": 33,
+            "Machine_20": 14,
+            "Machine_28": 23
+          }
+        }
+      ],
+      "Due Time": 30,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 123,
+      "Hash ID of Job": "virtual-job-123",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_03": 52,
+            "Machine_11": 36,
+            "Machine_21": 12,
+            "Machine_29": 28
+          }
+        }
+      ],
+      "Due Time": 24,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 124,
+      "Hash ID of Job": "virtual-job-124",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_04": 41,
+            "Machine_12": 36,
+            "Machine_22": 9,
+            "Machine_30": 23
+          }
+        }
+      ],
+      "Due Time": 29,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 125,
+      "Hash ID of Job": "virtual-job-125",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_05": 48,
+            "Machine_13": 36,
+            "Machine_23": 9,
+            "Machine_31": 28
+          }
+        }
+      ],
+      "Due Time": 24,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 126,
+      "Hash ID of Job": "virtual-job-126",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_06": 41,
+            "Machine_14": 25,
+            "Machine_24": 9,
+            "Machine_32": 30
+          }
+        }
+      ],
+      "Due Time": 25,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 127,
+      "Hash ID of Job": "virtual-job-127",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_07": 53,
+            "Machine_15": 38,
+            "Machine_25": 11,
+            "Machine_33": 30
+          }
+        }
+      ],
+      "Due Time": 26,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 128,
+      "Hash ID of Job": "virtual-job-128",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_08": 45,
+            "Machine_16": 34,
+            "Machine_26": 17,
+            "Machine_34": 33
+          }
+        }
+      ],
+      "Due Time": 29,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 129,
+      "Hash ID of Job": "virtual-job-129",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_01": 63,
+            "Machine_09": 42,
+            "Machine_17": 30,
+            "Machine_27": 10
+          }
+        }
+      ],
+      "Due Time": 24,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 130,
+      "Hash ID of Job": "virtual-job-130",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_02": 63,
+            "Machine_10": 51,
+            "Machine_18": 26,
+            "Machine_28": 17
+          }
+        }
+      ],
+      "Due Time": 26,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 131,
+      "Hash ID of Job": "virtual-job-131",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_03": 61,
+            "Machine_11": 46,
+            "Machine_19": 25,
+            "Machine_29": 18
+          }
+        }
+      ],
+      "Due Time": 30,
+      "Release Time": 0,
+      "color": "黄色"
+    },
+    {
+      "Job ID": 132,
+      "Hash ID of Job": "virtual-job-132",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_04": 69,
+            "Machine_12": 54,
+            "Machine_20": 25,
+            "Machine_30": 5
+          }
+        }
+      ],
+      "Due Time": 29,
+      "Release Time": 0,
+      "color": "蓝色"
+    },
+    {
+      "Job ID": 133,
+      "Hash ID of Job": "virtual-job-133",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_05": 59,
+            "Machine_13": 51,
+            "Machine_21": 35,
+            "Machine_31": 8
+          }
+        }
+      ],
+      "Due Time": 32,
+      "Release Time": 0,
+      "color": "本色"
+    },
+    {
+      "Job ID": 134,
+      "Hash ID of Job": "virtual-job-134",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_06": 69,
+            "Machine_14": 42,
+            "Machine_22": 35,
+            "Machine_32": 5
+          }
+        }
+      ],
+      "Due Time": 31,
+      "Release Time": 0,
+      "color": "白色"
+    },
+    {
+      "Job ID": 135,
+      "Hash ID of Job": "virtual-job-135",
+      "Operations": [
+        {
+          "Operation": "010",
+          "Prerequisites": [],
+          "Processing Time": {
+            "Machine_07": 67,
+            "Machine_15": 42,
+            "Machine_23": 26,
+            "Machine_33": 12
+          }
+        }
+      ],
+      "Due Time": 24,
+      "Release Time": 0,
+      "color": "黄色"
+    }
+  ],
+  "Priorities": {},
+  "Start Time": 0,
+  "Cancel Cost": 100000
+}
